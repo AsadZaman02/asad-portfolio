@@ -1,8 +1,11 @@
 
+/* Projects Section */
+
 .projects {
-  padding: 100px 8%;
+  padding: 110px 8%;
   background: #0b0b0f;
   color: #ffffff;
+  position: relative;
 }
 
 .projects-container {
@@ -10,66 +13,229 @@
   margin: 0 auto;
 }
 
-.projects-container h2 {
-  font-size: 36px;
-  margin-bottom: 12px;
+/* Section Heading */
+
+.projects-heading {
+  margin-bottom: 55px;
+}
+
+.projects-label {
+  display: inline-block;
+  color: #F59E0B;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.projects-heading h2 {
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin-bottom: 15px;
+}
+
+.projects-heading h2 span {
+  color: #F59E0B;
 }
 
 .projects-subtitle {
   color: #a1a1aa;
-  margin-bottom: 40px;
+  font-size: 16px;
+  line-height: 1.7;
 }
+
+/* Projects Grid */
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
 
+/* Project Cards */
+
 .project-card {
-  background: #15151d;
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #181820,
+    #111116
+  );
+
   border: 1px solid #292936;
-  border-radius: 16px;
-  padding: 30px;
-  transition: transform 0.3s ease, border-color 0.3s ease;
+  border-radius: 18px;
+  padding: 32px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #F59E0B,
+    transparent
+  );
+
+  opacity: 0;
+  transition: opacity 0.4s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-6px);
-  border-color: #F59E0B;
+  transform: translateY(-8px);
+  border-color: #F59E0B66;
+  box-shadow: 0 15px 45px #F59E0B12;
 }
+
+.project-card:hover::before {
+  opacity: 1;
+}
+
+/* Card Top */
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.project-number {
+  color: #F59E0B;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.project-status {
+  font-size: 11px;
+  color: #a1a1aa;
+  background: #252530;
+  border: 1px solid #353541;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Category */
+
+.project-category {
+  color: #F59E0B;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Project Title */
 
 .project-card h3 {
-  font-size: 22px;
+  font-size: 23px;
+  line-height: 1.4;
   margin-bottom: 15px;
+  font-weight: 700;
 }
 
-.project-card p {
+/* Description */
+
+.project-description {
   color: #a1a1aa;
-  line-height: 1.7;
+  font-size: 14px;
+  line-height: 1.8;
   margin-bottom: 25px;
 }
+
+/* Technologies */
 
 .project-tech {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 9px;
+  margin-top: auto;
 }
 
 .project-tech span {
-  background: #252538;
+  background: #252530;
   color: #F59E0B;
+  border: 1px solid #F59E0B22;
+
   padding: 7px 12px;
   border-radius: 20px;
-  font-size: 13px;
+
+  font-size: 12px;
+  font-weight: 500;
 }
+
+/* Card Footer */
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 30px;
+  padding-top: 20px;
+
+  border-top: 1px solid #292936;
+
+  color: #71717a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.project-arrow {
+  color: #F59E0B;
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* Responsive Design */
 
 @media (max-width: 768px) {
   .projects {
-    padding: 70px 6%;
+    padding: 80px 6%;
   }
 
   .projects-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    padding: 25px;
+  }
+
+  .projects-heading {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 400px) {
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  .project-card {
+    padding: 22px;
   }
 }
