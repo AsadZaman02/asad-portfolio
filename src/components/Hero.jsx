@@ -50,7 +50,7 @@ function Hero() {
         </p>
 
         <h1>
-          Building Digital
+          Building Intelligent
           <br />
           <span>Experiences.</span>
         </h1>
@@ -64,9 +64,10 @@ function Hero() {
         </h3>
 
         <p className="hero-description">
-          Computer Science graduate passionate about
-          software engineering, artificial intelligence,
-          and building technology that solves real-world problems.
+           I'm a Computer Science graduate exploring the intersection
+            of Artificial Intelligence and Software Engineering.
+            Passionate about developing intelligent applications
+            and turning ideas into practical solutions.
         </p>
 
         <div className="hero-buttons">
