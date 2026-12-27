@@ -15,7 +15,7 @@
 }
 
 .section-label {
-  color: #a78bfa;
+  color: #F59E0B;
   font-size: 12px;
   letter-spacing: 3px;
   margin-bottom: 15px;
@@ -28,7 +28,7 @@
 }
 
 .about-heading h2 span {
-  color: #8b5cf6;
+  color: #F59E0B;
 }
 
 .about-content {
@@ -45,7 +45,7 @@
 }
 
 .about-text h3 span {
-  color: #a78bfa;
+  color: #F59E0B;
 }
 
 .about-text p {
@@ -58,9 +58,9 @@
 .about-link {
   display: inline-block;
   margin-top: 15px;
-  color: #a78bfa;
+  color: #F59E0B;
   text-decoration: none;
-  border-bottom: 1px solid #8b5cf6;
+  border-bottom: 1px solid #F59E0B;
   padding-bottom: 5px;
 }
 
@@ -76,15 +76,19 @@
   border-radius: 12px;
   padding: 25px 20px;
   transition: 0.3s;
+  cursor: pointer;
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
 }
 
 .detail-card:hover {
-  border-color: #8b5cf6;
+  border-color: #F59E0B;
   transform: translateY(-5px);
+  background: #1d1d25;
+  box-shadow: 0 12px 30px rgba(245, 158, 11, 0.08);
 }
 
 .detail-number {
-  color: #8b5cf6;
+  color: #F59E0B;
   font-size: 12px;
 }
 

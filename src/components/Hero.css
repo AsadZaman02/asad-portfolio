@@ -27,7 +27,7 @@
 }
 
 .hero-tag {
-  color: #a78bfa;
+  color: #F59E0B;
   font-size: 12px;
   letter-spacing: 2px;
   display: flex;
@@ -52,7 +52,7 @@
 }
 
 .hero h1 span {
-  color: #8b5cf6;
+  color: #F59E0B;
 }
 
 .hero h2 {
@@ -90,7 +90,7 @@
 }
 
 .primary-btn:hover {
-  background: #7c3aed;
+  background: #F59E0B;
   transform: translateY(-3px);
 }
 
@@ -100,7 +100,7 @@
 }
 
 .secondary-btn:hover {
-  border-color: #8b5cf6;
+  border-color: #F59E0B;
 }
 
 .hero-socials {
@@ -116,7 +116,7 @@
 }
 
 .hero-socials a:hover {
-  color: #a78bfa;
+  color: #F59E0B;
 }
 
 .hero-decoration {
@@ -131,9 +131,9 @@
 .decoration-circle {
   width: 240px;
   height: 240px;
-  border: 1px solid #8b5cf6;
+  border: 1px solid #F59E0B;
   border-radius: 50%;
-  box-shadow: 0 0 80px #8b5cf633;
+  box-shadow: 0 0 80px #F59E0B33;
   animation: float 5s ease-in-out infinite;
 }
 
@@ -224,7 +224,7 @@
   }
 
   to {
-    box-shadow: 0 0 90px #8b5cf666;
+    box-shadow: 0 0 90px #F59E0B33;
   }
 }
 
@@ -245,3 +245,23 @@
   transform: scale(0.96);
 }
 
+.typing-text {
+  color: #F59E0B;
+  font-size: 22px;
+  font-weight: 600;
+  min-height: 32px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.typing-cursor {
+  color: #F59E0B;
+  margin-left: 3px;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}

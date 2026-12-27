@@ -47,17 +47,21 @@ function About() {
           <div className="about-details">
 
             <div className="detail-card">
+              <a href="#education" className="about-link">
               <span className="detail-number">01</span>
               <h4>Education</h4>
               <p>BS Computer Science</p>
               <small>SZABIST University, Islamabad</small>
+              </a>
             </div>
 
             <div className="detail-card">
+              <a href="#experience" className="about-link">
               <span className="detail-number">02</span>
               <h4>Experience</h4>
               <p>Technical & Research Roles</p>
               <small>PTCL · IDR · SkySol Technologies</small>
+               </a>
             </div>
 
             <div className="detail-card">
