@@ -21,6 +21,14 @@ const experiences = [
   },
   {
     id: 3,
+    role: "Project Manager",
+    company: "SkySol Technologies",
+    period: "August 2025 – Present",
+    description:
+      "Managed and coordinated a six-member team responsible for delivering web and mobile application projects at SkySol Technologies. Oversaw project planning, task allocation, progress monitoring, and team communication to ensure efficient project execution. Collaborated with developers and team members to understand project requirements, address implementation challenges, and coordinate development activities from planning through delivery.",
+  },
+  {
+    id: 4,
     role: "Computer Engineer Intern",
     company: "NESCOM / NECOP",
     period: "July 2023 – August 2023",
@@ -28,7 +36,7 @@ const experiences = [
       "Developed and tested Convolutional Neural Network (CNN) models for object and face recognition. Experimented with pose estimation algorithms using Pandas and Matplotlib for data processing and visualization. Documented AI experiments and testing procedures.",
   },
   {
-    id: 4,
+    id: 5,
     role: "Media Director (Volunteer)",
     company: "Bunyaad",
     period: "March 2023 – Present",

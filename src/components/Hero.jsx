@@ -64,8 +64,8 @@ function Hero() {
         </h3>
 
         <p className="hero-description">
-           I'm a Computer Science graduate exploring the intersection
-            of Artificial Intelligence and Software Engineering.
+           I'm a Computer Science graduate exploring the field of 
+           Artificial Intelligence and Software Engineering.
             Passionate about developing intelligent applications
             and turning ideas into practical solutions.
         </p>
